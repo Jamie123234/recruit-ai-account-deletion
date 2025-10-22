@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Your Account - RecruitAI</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #fef5f1 0%, #fff 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            padding: 20px 40px;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            color: #e67e50;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .container {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .content {
+            max-width: 600px;
+            background: white;
+            border-radius: 16px;
+            padding: 48px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .icon {
+            width: 80px;
+            height: 80px;
+            background: #fee;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 24px;
+            font-size: 40px;
+        }
+
+        h1 {
+            color: #2d2d2d;
+            font-size: 32px;
+            margin-bottom: 16px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 18px;
+            margin-bottom: 32px;
+            line-height: 1.6;
+        }
+
+        .info-box {
+            background: #f8f9fa;
+            border-left: 4px solid #e67e50;
+            padding: 20px;
+            margin: 24px 0;
+            text-align: left;
+            border-radius: 4px;
+        }
+
+        .info-box h3 {
+            color: #2d2d2d;
+            font-size: 16px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .info-box ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .info-box li {
+            color: #555;
+            font-size: 14px;
+            margin-bottom: 8px;
+            padding-left: 24px;
+            position: relative;
+        }
+
+        .info-box li:before {
+            content: "•";
+            color: #e67e50;
+            font-weight: bold;
+            position: absolute;
+            left: 8px;
+        }
+
+        .email-button {
+            display: inline-block;
+            background: #e67e50;
+            color: white;
+            padding: 16px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            margin-top: 24px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(230, 126, 80, 0.3);
+        }
+
+        .email-button:hover {
+            background: #d66940;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(230, 126, 80, 0.4);
+        }
+
+        .support-text {
+            color: #888;
+            font-size: 14px;
+            margin-top: 24px;
+        }
+
+        .support-email {
+            color: #e67e50;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .support-email:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px;
+            color: #999;
+            font-size: 14px;
+        }
+
+        @media (max-width: 640px) {
+            .content {
+                padding: 32px 24px;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+
+            .subtitle {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">RecruitAI</div>
+    </div>
+
+    <div class="container">
+        <div class="content">
+            <div class="icon">⚠️</div>
+            <h1>Delete Your Account</h1>
+            <p class="subtitle">We're sorry to see you go. Before you proceed, please review the information below.</p>
+
+            <div class="info-box">
+                <h3>What happens when you delete your account:</h3>
+                <ul>
+                    <li>All your personal data will be permanently removed</li>
+                    <li>Your profile and applications will be deleted</li>
+                    <li>You'll lose access to all saved jobs and messages</li>
+                    <li>This action cannot be undone</li>
+                </ul>
+            </div>
+
+            <p style="color: #555; margin-bottom: 8px;">To proceed with account deletion, please contact our support team:</p>
+
+            <a href="mailto:support@appcraftstudios.com?subject=Account%20Deletion%20Request%20-%20RecruitAI&body=Hello%20RecruitAI%20Support%20Team%2C%0D%0A%0D%0AI%20would%20like%20to%20request%20the%20deletion%20of%20my%20RecruitAI%20account.%0D%0A%0D%0AAccount%20Details%3A%0D%0AEmail%20Address%3A%20%5BYour%20registered%20email%5D%0D%0AUsername%3A%20%5BYour%20username%2C%20if%20applicable%5D%0D%0A%0D%0AI%20understand%20that%20this%20action%20will%20permanently%20delete%20all%20my%20data%2C%20including%3A%0D%0A-%20My%20profile%20information%0D%0A-%20Job%20applications%20and%20history%0D%0A-%20Saved%20jobs%20and%20preferences%0D%0A-%20All%20messages%20and%20communications%0D%0A%0D%0AI%20confirm%20that%20I%20want%20to%20proceed%20with%20this%20deletion%20request.%0D%0A%0D%0AThank%20you%2C%0D%0A%5BYour%20Name%5D" class="email-button">
+                Send Deletion Request
+            </a>
+
+            <p class="support-text">
+                Or email us directly at<br>
+                <a href="mailto:support@appcraftstudios.com" class="support-email">support@appcraftstudios.com</a>
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 RecruitAI. All rights reserved.
+    </footer>
+</body>
+</html>
